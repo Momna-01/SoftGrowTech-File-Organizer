@@ -1,0 +1,1 @@
+This Python-based automation tool is designed to manage and organize cluttered directories. It identifies files based on their extensions and moves them into categorized folders such as Images, Documents, and Videos, ensuring a clean and structured workspace.
